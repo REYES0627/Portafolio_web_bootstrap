@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Portafolio - Inicio</title>
+
+    <!-- Fuente Poppins desde Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+
+  <body>
+    <!-- 🔹 Barra de navegación tecnológica -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-personalizada">
+        <div class="container-fluid">
+          <!-- Marca o nombre -->
+          <a class="navbar-brand text-light fw-bold" href="index.html"
+            >Jeampier Reyes</a
+          >
+
+          <!-- Botón para móviles -->
+          <button
+            class="navbar-toggler bg-light"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuNav"
+            aria-controls="menuNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Items del menú -->
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="menuNav"
+          >
+            <ul class="navbar-nav mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html"
+                  >Inicio</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="sobre-mi.html">Sobre mí</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="proyectos.html">Proyectos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="habilidades.html">Habilidades</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contacto.html">Contacto</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- 🔹 Inicio -->
+    <section id="inicio" class="container text-center my-5">
+      <h2>¡Hola! Soy Jeampier Reyes Bruno</h2>
+      <p>
+        Soy un estudiante de la Universidad Continental, con una profunda pasión
+        por la tecnología y la música. Mi enfoque está en el desarrollo de
+        aplicaciones, videojuegos y páginas web.
+      </p>
+    </section>
+
+    <!-- 🔹 Carrusel centrado -->
+    <section class="d-flex justify-content-center my-5">
+      <div
+        id="carouselExample"
+        class="carousel slide carrusel-limitado"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="img\FRASE1.png"
+              class="d-block w-100"
+              alt="Primera Imagen"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="img\Proyectos_carrusel.png"
+              class="d-block w-100"
+              alt="Segunda Imagen"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="img\Habilidades.png"
+              class="d-block w-100"
+              alt="Tercera Imagen"
+            />
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExample"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExample"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 🔹 Footer -->
+    <footer class="bg-dark text-light text-center py-3 mt-5">
+      <p>&copy; 2025 Jeampier Reyes Bruno. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- JS externo -->
+    <script src="script.js"></script>
+  </body>
+</html>

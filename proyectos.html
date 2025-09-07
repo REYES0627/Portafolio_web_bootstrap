@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proyectos - Mi Portafolio</title>
+
+    <!-- Fuente Poppins desde Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+
+  <body>
+    <!-- 🔹 Barra de navegación tecnológica -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-personalizada">
+        <div class="container-fluid">
+          <!-- Marca o nombre -->
+          <a class="navbar-brand text-light fw-bold" href="index.html"
+            >Jeampier Reyes</a
+          >
+
+          <!-- Botón para móviles -->
+          <button
+            class="navbar-toggler bg-light"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuNav"
+            aria-controls="menuNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Items del menú -->
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="menuNav"
+          >
+            <ul class="navbar-nav mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="sobre-mi.html">Sobre mí</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="proyectos.html"
+                  >Proyectos</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="habilidades.html">Habilidades</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contacto.html">Contacto</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- 🔹 Proyectos -->
+    <section id="proyectos" class="container my-5">
+      <h2 class="text-center mb-4">Proyectos</h2>
+      <div class="row g-4">
+        <!-- Proyecto 1 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="img\Automata.png" class="card-img-top" alt="Proyecto 1" />
+            <div class="card-body">
+              <h5 class="card-title">Automata de Insights Educativos</h5>
+              <p class="card-text">
+                Diseño del automata con un enfoque educativo.
+              </p>
+              <a
+                href="https://automata-ten.vercel.app/"
+                target="_blank"
+                class="btn btn-primary"
+                >Ver Demo</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyecto 2 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="img\PaginaWebCevicheria.png"
+              class="card-img-top"
+              alt="Proyecto 2"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Pagina web de una Cevicheria</h5>
+              <p class="card-text">
+                Pagina web hecho con html, css y javascript.
+              </p>
+              <a
+                href="https://paginaweb-wine-mu.vercel.app/"
+                target="_blank"
+                class="btn btn-primary"
+                >Ver Demo</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyecto 3 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="img\VideojuegoCDD.png"
+              class="card-img-top"
+              alt="Proyecto 3"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Videojuego "Cuerdas del Destino"</h5>
+              <p class="card-text">
+                Videojuego desarrollado en Unity en estado inicial
+              </p>
+              <a
+                href="https://asteroide.vercel.app/"
+                target="_blank"
+                class="btn btn-primary"
+                >Ver Demo</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🔹 Footer -->
+    <footer class="bg-dark text-light text-center py-3 mt-5">
+      <p>&copy; 2025 Jeampier Reyes Bruno. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- JS externo -->
+    <script src="script.js"></script>
+  </body>
+</html>
